@@ -2,9 +2,17 @@
 <h1><%= title %></h1>
 <script type="text/javascript" src="js/HanoiModel.js"></script>
 <script type="text/javascript" src="js/Hanoi.js"></script>
+<p id="status">Перенесите все кольца на правый стержень. Кликните стержень, чтобы взять верхнее.</p>
 <canvas id="HanoiTower" width="700" height="300">
     canvas не поддерживается!
 </canvas>
+<div>
+    <label>Колец
+        <input id="disk-count" type="number" min="3" max="8" step="1" value="5">
+    </label>
+    <button id="restart" type="button">Заново</button>
+    <span id="moves">Ходов: 0</span>
+</div>
 <script>
     Start();
 </script>

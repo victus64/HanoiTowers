@@ -4,12 +4,25 @@
       <link type="text/css" rel="stylesheet" media="all" href="css/style-sub.css" />
       <script type="text/javascript" src="js/HanoiModel.js"></script>
       <script type="text/javascript" src="js/Hanoi.js"></script>
+      <style>
+        button, input { font: inherit; }
+        #board { margin: 8px 0; }
+        .row { display: flex; gap: 12px; align-items: center; }
+      </style>
   </head>
   <body>
       <h1>Ханойские башенки.</h1>
+      <p id="status">Перенесите все кольца на правый стержень. Кликните стержень, чтобы взять верхнее.</p>
       <canvas id="HanoiTower" width="700" height="300">
           canvas не поддерживается!
       </canvas>
+      <div class="row">
+          <label>Колец
+              <input id="disk-count" type="number" min="3" max="8" step="1" value="5">
+          </label>
+          <button id="restart" type="button">Заново</button>
+          <span id="moves">Ходов: 0</span>
+      </div>
       <script>
           Start();
       </script>
